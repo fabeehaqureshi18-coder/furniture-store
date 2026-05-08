@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Lumina Furniture</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Lumina<span>.</span></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <a href="cart.html" class="cart-icon">
+                🛒
+                <span id="cart-badge" class="cart-badge" style="display: none;">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 class="section-title">Get In Touch</h1>
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <h3>We'd love to hear from you</h3>
+                    <p>Whether you have a question about our products, need help with an order, or just want to say hi, our team is ready to answer all your questions.</p>
+                    
+                    <h4 style="margin-top: 2rem;">Address</h4>
+                    <p>123 Furniture Lane<br>Design District, CA 90210</p>
+                    
+                    <h4 style="margin-top: 1.5rem;">Email</h4>
+                    <p>support@luminafurniture.com</p>
+                    
+                    <h4 style="margin-top: 1.5rem;">Phone</h4>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+                
+                <div class="checkout-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-secondary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lumina Furniture. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
